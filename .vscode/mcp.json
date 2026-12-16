@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "hex-digital": {
+      "type": "http",
+      "url": "https://www.hexdigital.com/mcp"
+    }
+  }
+}
